@@ -1,0 +1,19 @@
+[package]
+name = "geyser-lattice-test"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+agave-geyser-plugin-interface = "2.2.2"
+solana-lattice-hash = "2.2.2"
+solana-pubkey = "2.2.1"
+solana-account = "2.2.1"
+solana-hash = "2.2.1"
+solana-logger = "2.3.1"
+dashmap = "6.1.0"
+blake3 = "1.5.5"
+smallvec = { version = "1.14.0", features = ["const_generics"] }
+log = "0.4.25"
+
+[lib]
+crate-type = ["cdylib", "rlib"]
